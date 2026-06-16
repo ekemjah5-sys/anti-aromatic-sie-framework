@@ -1,0 +1,21 @@
+{
+  "title": "A Hybrid Analytical-Computational Framework for Mapping Self-Interaction Errors in Strained Anti-Aromatic Radical Scavengers",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Johnson, Aniema Ekemini",
+      "affiliation": "Southern British High Schools, Calabar, Cross River State, Nigeria"
+    }
+  ],
+  "description": "Density Functional Theory (DFT) systematically struggles with self-interaction and delocalization errors in highly strained, non-benzenoid configurations. This artifact leads to an unphysical over-delocalization of electron density, which artificially elevates frontier molecular orbital levels and obscures real radical scavenging kinetics. To address this challenge, we present a robust, hybrid analytical-computational modeling paradigm. By employing analytical Hückel Molecular Orbital (HMO) theory coupled with symmetry-adapted linear combinations (SALCs) within the C_s point group, we derive a closed-form characteristic polynomial for a novel strained core: bicycloocta-1,3,5,7-tetraene-2,3-diol. We evaluate its highest occupied molecular orbital (E_HOMO) and electrophilic Fukui functions manually using first-order perturbation theory across a continuous geometric strain tracking parameter (k_s). To validate this analytical boundary, high-level electronic structure calculations were conducted using the Psi4 quantum chemistry engine. Benchmarking local composite density functionals (B97-3c/def2-mTZVP) against range-separated hybrid systems (omegaB97X-D/6-31G) reveals a substantial, highly predictable self-interaction error of 2.2613 eV for the base framework and 2.1363 eV for a strained five-membered ring variant core. This tight uniformity across the molecular test set confirms that our manual scaling law, E_HOMO(k_s) ~ alpha + k_s*beta, acts as an elegant, low-cost topological dial to map systematically the delocalization error gap. Furthermore, open-shell unrestricted Kohn-Sham (UKS) calculations indicate that the structural strain present in this anti-aromatic network lowers its vertical ionization potential (IP) to 7.0747 eV, significantly outperforming classic reference antioxidants like natural resveratrol (7.40 eV) and catechol (8.10 eV). This study establishes our integrated framework as an authoritative tool for the rational, hand-calculated optimization of high-efficiency synthetic radical scavengers.",
+  "keywords": [
+    "Density Functional Theory",
+    "Self-Interaction Error",
+    "Hückel Molecular Orbital Theory",
+    "Anti-Aromaticity",
+    "Radical Scavengers"
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0"
+}
